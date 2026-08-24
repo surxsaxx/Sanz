@@ -1,0 +1,6 @@
+{
+  "name": "Config Brazil Freestyle",
+  "description": "Repository Config Android - ModDroid",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

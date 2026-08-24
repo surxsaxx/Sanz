@@ -1,0 +1,47 @@
+{
+  "rules": {
+    "adminAuth": "auth != null",
+    "userAuth": "true",
+    "roles": {}
+  },
+  "schema": {
+    "modules": {
+      "__type__": "collection",
+      "__rules__": {
+        "read": "true",
+        "write": "true"
+      },
+      "fields": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "type": { "type": "string" },
+        "platform": { "type": "string" },
+        "downloads": { "type": "number" },
+        "description": { "type": "string" },
+        "features": { "type": "array", "items": { "type": "string" } },
+        "author": { "type": "string" },
+        "repo": { "type": "string" },
+        "fileSize": { "type": "string" },
+        "fileFormat": { "type": "string" },
+        "fileName": { "type": "string" },
+        "fileData": { "type": "string" },
+        "installSteps": { "type": "array", "items": { "type": "string" } },
+        "changelog": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "number" }
+      }
+    },
+    "visitors": {
+      "__type__": "collection",
+      "__rules__": {
+        "read": "true",
+        "write": "true"
+      },
+      "fields": {
+        "name": { "type": "string" },
+        "icon": { "type": "string" },
+        "arrivedAt": { "type": "string" },
+        "timestamp": { "type": "number" }
+      }
+    }
+  }
+}
